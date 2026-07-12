@@ -11,8 +11,10 @@ software, not a product: nothing here is offered for sale or
 distribution.
 
 **Irving Companion** is its iOS companion app, which uses Apple's
-FinanceKit to reflect the household's own Apple Card and Apple Savings
-activity in the household's private ledger.
+FinanceKit to reflect the household's own Apple Card, Apple Cash, and
+Apple Savings activity in the household's private ledger — including
+automatic daily background updates, so the ledger stays current
+without opening the app.
 
 - [Irving Companion — Privacy Policy](./irving-companion-privacy.html)
 
